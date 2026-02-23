@@ -1,0 +1,10 @@
+fun calculateTax(income: Double):Double{
+    val tax = income * 0.10
+    return tax
+}
+
+fun main() {
+val income = 10000.0
+val tax = calculateTax(income)
+println("Your tax is: " + tax)
+}
